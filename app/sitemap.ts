@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllRecords } from "@/lib/archive";
+import { getSiteUrl } from "@/lib/site-url";
 
 const primaryRoutes = [
   "",
@@ -13,7 +14,7 @@ const primaryRoutes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const origin = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const origin = getSiteUrl().origin;
   const updated = new Date();
   const recordRoutes = getAllRecords().map((record) => `/${record.type}s/${record.id}`);
 

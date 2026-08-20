@@ -1,13 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import Navigation from "@/components/Navigation";
 import SiteFooter from "@/components/SiteFooter";
+import { getSiteUrl } from "@/lib/site-url";
 // @ts-ignore: side-effect CSS import - handled by Next.js bundler
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  ),
+  metadataBase: getSiteUrl(),
   title: {
     default: "The Harlequin — Season One: Mercy Harbor",
     template: "%s | The Harlequin",
