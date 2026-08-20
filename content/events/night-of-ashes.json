@@ -1,0 +1,55 @@
+{
+  "id": "night-of-ashes",
+  "type": "event",
+  "name": "The Night of Ashes",
+  "date": "1987-10-14",
+  "status": "Unresolved",
+  "officialCause": "Electrical Fire",
+  "summary": "The defining tragedy of Mercy Harbor. Witness accounts remain contradictory.",
+  "image": "/images/events/night-of-ashes-detail-v1.webp",
+  "timeline": [
+    {
+      "time": "19:00",
+      "description": "Doors Open"
+    },
+    {
+      "time": "20:00",
+      "description": "Performance Begins"
+    },
+    {
+      "time": "22:43",
+      "description": "Last Verified Audience Photograph"
+    },
+    {
+      "time": "23:17",
+      "description": "Clock Stops"
+    },
+    {
+      "time": "23:18",
+      "description": "Witness Accounts Diverge"
+    },
+    {
+      "time": "23:52",
+      "description": "Fire Reported"
+    },
+    {
+      "time": "02:11",
+      "description": "Theater Lost"
+    }
+  ],
+  "relatedCharacters": [
+    "ethan-graves",
+    "sarah-holt",
+    "evelyn-bishop",
+    "elias-mercer"
+  ],
+  "relatedLocations": [
+    "grand-meridian",
+    "mirror-hall"
+  ],
+  "relatedArtifacts": [
+    "pocket-watch",
+    "burned-program",
+    "charred-mask"
+  ]
+}

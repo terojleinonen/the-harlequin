@@ -1,0 +1,16 @@
+{
+  "id": "saint-judes-bulletin",
+  "type": "document",
+  "classification": "Church",
+  "title": "St. Dismas Parish Bulletin",
+  "date": "1987-10-18",
+  "status": "Published",
+  "author": "St. Dismas Church",
+  "summary": "Community prayer request following the tragedy.",
+  "image": "/images/documents/saint-judes-bulletin-v1.webp",
+  "content": "The parish requests prayers for all families affected by the recent events. May Mercy Harbor find healing and strength in the days ahead.",
+  "relatedCharacters": ["father-michael-kane"],
+  "relatedLocations": ["saint-judes-hill"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": []
+}

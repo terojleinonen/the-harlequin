@@ -1,0 +1,14 @@
+{
+  "id": "research-notebook",
+  "type": "artifact",
+  "name": "Research Notebook",
+  "status": "Active",
+  "image": "/images/artifacts/research-notebook-detail-v1.webp",
+  "description": "Noah Bishop handwritten notes on patterns, dates, photographs, and contradictions.",
+  "relatedCharacters": [
+    "noah-bishop"
+  ],
+  "relatedEvents": [
+    "smiling-sailor-discovery"
+  ]
+}

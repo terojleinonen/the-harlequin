@@ -1,0 +1,17 @@
+{
+  "id": "library-archive",
+  "type": "location",
+  "name": "Mercy Harbor Library Archive",
+  "district": "Old Town",
+  "status": "Active",
+  "summary": "A quiet archive room filled with newspapers, microfilm, town records, and missing pieces of Mercy Harbor official story.",
+  "image": "/images/locations/library-archive-detail-v1.webp",
+  "symbol": "Ledger",
+  "relatedCharacters": [
+    "noah-bishop",
+    "grace-whitlock"
+  ],
+  "relatedEvents": [
+    "smiling-sailor-discovery"
+  ]
+}

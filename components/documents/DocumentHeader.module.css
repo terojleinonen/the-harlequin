@@ -1,0 +1,19 @@
+.header {
+  margin-bottom: 40px;
+}
+
+.agency {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.7rem;
+  opacity: 0.75;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.05;
+}

@@ -1,0 +1,16 @@
+{
+  "id": "harbor-district",
+  "type": "location",
+  "name": "Harbor District",
+  "district": "Mercy Harbor Waterfront",
+  "status": "Active",
+  "summary": "The working heart of Mercy Harbor: docks, fishing boats, warehouses, repair yards, and the town most honest labor.",
+  "image": "/images/locations/harbor-district-detail-v1.webp",
+  "symbol": "Anchor",
+  "relatedCharacters": [
+    "ethan-graves"
+  ],
+  "relatedEvents": [
+    "smiling-sailor-discovery"
+  ]
+}

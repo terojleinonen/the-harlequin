@@ -1,0 +1,28 @@
+{
+  "id": "costume-vault",
+  "type": "location",
+  "name": "Costume Vault",
+  "district": "Grand Meridian",
+  "status": "Restricted",
+  "summary": "An archive containing costumes, masks, and theatrical records spanning generations.",
+  "image": "/locations/costume-vault-v1.jpeg",
+  "symbol": "Mask",
+  "collections": [
+    "workers",
+    "authorities",
+    "dreamers",
+    "witnesses",
+    "masked"
+  ],
+  "relatedCharacters": [
+    "evelyn-bishop",
+    "elias-mercer"
+  ],
+  "relatedArtifacts": [
+    "costume-ledger",
+    "charred-mask"
+  ],
+  "relatedEvents": [
+    "night-of-ashes"
+  ]
+}

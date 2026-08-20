@@ -1,0 +1,18 @@
+{
+  "id": "ben-torres",
+  "type": "character",
+  "name": "Ben Torres",
+  "occupation": "Deputy Sheriff",
+  "status": "Active",
+  "mask": "The Good Deputy",
+  "truth": "Loyalty without judgment becomes silence.",
+  "summary": "Sarah Holt's deputy and the investigation's procedural anchor. Ben's loyalty begins to fracture when protecting the office conflicts with protecting the public.",
+  "image": "/images/characters/ben-torres-campaign-v1.webp",
+  "symbol": "Radio",
+  "color": "Harbor Blue",
+  "revealAfter": "s01e01",
+  "relatedCharacters": ["sarah-holt", "ethan-graves"],
+  "relatedLocations": ["sheriffs-office", "grand-meridian"],
+  "relatedEvents": ["season-one-investigation"],
+  "relatedArtifacts": ["evidence-box"]
+}

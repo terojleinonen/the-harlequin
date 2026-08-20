@@ -1,0 +1,40 @@
+.stamp {
+    position: absolute;
+    top: 48px;
+    right: 48px;
+    border: 3px solid #922;
+    color: #922;
+    padding: 12px 20px;
+    transform: rotate(-12deg);
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+.partial {
+  color: #8b1e1e;
+  border-color: #8b1e1e;
+}
+
+.archived {
+  color: #3f4e5f;
+  border-color: #3f4e5f;
+}
+
+.official {
+  color: #1f4e79;
+  border-color: #1f4e79;
+}
+
+.disputed {
+  color: #a35d00;
+  border-color: #a35d00;
+}
+
+.restricted {
+  color: #4b0f0f;
+  border-color: #4b0f0f;
+}

@@ -1,0 +1,36 @@
+.glow {
+  position: absolute;
+  inset: -8px;
+
+  border-radius: 999px;
+
+  pointer-events: none;
+
+  transition: .35s;
+
+  opacity: .35;
+}
+
+.importance1 {
+  box-shadow: 0 0 8px rgba(176,138,58,.08);
+}
+
+.importance2 {
+  box-shadow: 0 0 10px rgba(176,138,58,.10);
+}
+
+.importance3 {
+  box-shadow: 0 0 14px rgba(176,138,58,.18);
+}
+
+.importance4 {
+  box-shadow: 0 0 20px rgba(176,138,58,.28);
+}
+
+.importance5 {
+  box-shadow: 0 0 34px rgba(176,138,58,.45);
+}
+
+.active {
+  opacity: 1;
+}

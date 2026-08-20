@@ -1,0 +1,21 @@
+{
+  "id": "room-17",
+  "type": "location",
+  "name": "Room 17",
+  "status": "Unverified",
+  "summary": "A room referenced in conflicting architectural records. Its existence cannot be conclusively proven.",
+  "image": "/locations/room-17-v1.jpeg",
+  "symbol": "Unknown",
+  "knownFacts": [
+    "Appears on some blueprints.",
+    "Absent from others.",
+    "Witness descriptions conflict."
+  ],
+  "relatedCharacters": [
+    "elias-mercer"
+  ],
+  "relatedLocations": [
+    "grand-meridian",
+    "mirror-hall"
+  ]
+}

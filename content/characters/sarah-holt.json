@@ -1,0 +1,46 @@
+{
+  "id": "sarah-holt",
+  "type": "character",
+  "name": "Sarah Holt",
+  "age": 39,
+  "occupation": "Sheriff of Mercy Harbor",
+  "status": "Active",
+  "mask": "The Protector",
+  "truth": "She cannot save everyone.",
+  "summary": "Born and raised in Mercy Harbor. Sarah inherited responsibility for a town already carrying secrets. She believes protecting the town means protecting its people, even when the truth threatens both.",
+  "image": "/images/characters/sarah-holt-campaign-v1.webp",
+  "symbol": "Town Hall Clock",
+  "color": "Forest Green",
+  "arc": {
+    "start": "Protector",
+    "middle": "Defender",
+    "end": "Truth Teller"
+  },
+  "coreWound": "Her father died carrying secrets connected to the Night of Ashes.",
+  "greatestFear": "Failure.",
+  "greatestDesire": "Safety.",
+  "relatedCharacters": [
+    "ethan-graves",
+    "noah-bishop",
+    "ben-torres",
+    "victor-shaw",
+    "elias-mercer"
+  ],
+  "relatedLocations": [
+    "sheriffs-office",
+    "grand-meridian",
+    "town-hall"
+  ],
+  "relatedEvents": [
+    "night-of-ashes",
+    "season-one-investigation"
+  ],
+  "relatedArtifacts": [
+    "fathers-watch",
+    "evidence-box"
+  ],
+  "quotes": [
+    "A town is not a building. It is the people inside it.",
+    "Sometimes the truth saves people. Sometimes it just hurts them."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sheriffs-office",
+  "type": "location",
+  "name": "Sheriff's Office",
+  "district": "Old Town",
+  "status": "Active",
+  "summary": "A small, practical office where evidence, duty, and political pressure collide.",
+  "image": "/images/locations/sheriffs-office-detail-v1.webp",
+  "symbol": "Badge",
+  "relatedCharacters": [
+    "sarah-holt",
+    "ben-torres"
+  ],
+  "relatedEvents": [
+    "season-one-investigation"
+  ]
+}

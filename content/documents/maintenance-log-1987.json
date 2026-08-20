@@ -1,0 +1,16 @@
+{
+  "id": "maintenance-log-1987",
+  "type": "document",
+  "classification": "Technical",
+  "title": "Maintenance Log - October 1987",
+  "date": "1987-10-10",
+  "status": "Archived",
+  "author": "Grand Meridian Facilities Office",
+  "summary": "Electrical systems were inspected days before the fire.",
+  "image": "/images/documents/maintenance-log-1987-v1.webp",
+  "content": "Inspection completed. Main wiring systems operational. Emergency lighting tested successfully. No abnormalities reported. Follow-up review scheduled for November.",
+  "relatedCharacters": ["elias-mercer"],
+  "relatedLocations": ["grand-meridian"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": ["maintenance-ledger"]
+}

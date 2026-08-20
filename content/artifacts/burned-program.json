@@ -1,0 +1,12 @@
+{
+  "id": "burned-program",
+  "type": "artifact",
+  "name": "Burned Theater Program",
+  "status": "Partial",
+  "image": "/archive/artifacts/burned-program.jpeg",
+  "description": "A partially burned program recovered after the Night of Ashes.",
+  "visibleText": "FINAL PERFORMANCE",
+  "relatedEvents": [
+    "night-of-ashes"
+  ]
+}

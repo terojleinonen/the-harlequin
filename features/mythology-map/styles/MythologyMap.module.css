@@ -1,0 +1,581 @@
+.page {
+  min-height: 100vh;
+  padding: 48px clamp(20px, 5vw, 64px);
+  background:
+    radial-gradient(circle at 50% 20%, rgba(176, 138, 58, 0.13), transparent 34%),
+    linear-gradient(180deg, #081522, #06101a 55%, #03070c);
+  color: var(--ivory);
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.header > p:first-child {
+  margin: 0 0 10px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.72rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(3.6rem, 8vw, 7rem);
+  font-weight: 400;
+  line-height: 0.9;
+}
+
+.intro {
+  display: block;
+  max-width: 720px;
+  margin-top: 18px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.mapColumn {
+  min-width: 0;
+}
+
+.mapToolbar {
+  display: grid;
+  grid-template-columns: auto minmax(150px, 1fr);
+  align-items: end;
+  gap: 28px;
+  min-height: 72px;
+  padding: 15px 18px;
+  border: 1px solid rgba(176, 138, 58, 0.18);
+  border-bottom: 0;
+  background: rgba(5, 13, 22, 0.88);
+}
+
+.mapToolbar span,
+.mapToolbar strong {
+  display: block;
+}
+
+.mapToolbar span {
+  margin-bottom: 6px;
+  color: #93b7c3;
+  text-transform: uppercase;
+  letter-spacing: .17em;
+  font-size: .58rem;
+}
+
+.mapToolbar strong {
+  color: var(--ivory);
+  font: 400 1rem var(--font-serif);
+}
+
+.progress {
+  height: 2px;
+  margin-bottom: 7px;
+  overflow: hidden;
+  background: rgba(126, 177, 194, .18);
+}
+
+.progress i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #598da0, #d0ae62);
+  box-shadow: 0 0 14px rgba(208, 174, 98, .38);
+  transition: width .35s ease;
+}
+
+.map {
+  position: relative;
+  min-height: 720px;
+  overflow: hidden;
+  border: 1px solid rgba(176, 138, 58, 0.18);
+  background:
+    radial-gradient(circle at 50% 50%, rgba(176, 138, 58, 0.12), transparent 28%),
+    radial-gradient(circle at 22% 24%, rgba(62, 121, 143, .1), transparent 22%),
+    linear-gradient(rgba(110, 157, 171, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110, 157, 171, .035) 1px, transparent 1px),
+    #050d16;
+  background-size: auto, auto, 48px 48px, 48px 48px, auto;
+  box-shadow: 0 40px 100px rgba(0,0,0,.45);
+}
+
+.mapIndex {
+  position: absolute;
+  top: 17px;
+  left: 19px;
+  z-index: 3;
+  color: #789aa6;
+  text-transform: uppercase;
+  letter-spacing: .17em;
+  font-size: .54rem;
+}
+
+.map::before {
+  content: "";
+  position: absolute;
+  inset: 9%;
+  border: 1px solid rgba(176, 138, 58, 0.12);
+  border-radius: 50%;
+}
+
+.map::after {
+  content: "";
+  position: absolute;
+  inset: 18%;
+  border: 1px solid rgba(176, 138, 58, 0.08);
+  border-radius: 50%;
+}
+
+.svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.line,
+.discoveredLine,
+.activeLine {
+  stroke: rgba(118, 158, 172, 0.34);
+  stroke-width: 0.16;
+}
+
+.discoveredLine {
+  stroke: rgba(208, 174, 98, .62);
+}
+
+.activeLine {
+  stroke: rgba(220, 184, 92, 0.95);
+  stroke-width: 0.28;
+  filter: drop-shadow(0 0 4px rgba(176, 138, 58, 0.8));
+}
+
+.label {
+  fill: var(--gold);
+  font-size: 2.1px;
+  letter-spacing: 0.08em;
+  text-anchor: middle;
+}
+
+.node {
+  position: absolute;
+  z-index: 2;
+  width: 160px;
+  min-height: 92px;
+  transform: translate(-50%, -50%);
+  padding: 14px;
+  border: 1px solid rgba(176, 138, 58, 0.38);
+  background:
+    linear-gradient(180deg, rgba(232, 223, 202, 0.07), rgba(0,0,0,.28)),
+    rgba(7, 17, 28, 0.94);
+  color: var(--ivory);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.node:hover {
+  transform: translate(-50%, -50%) scale(1.04);
+  border-color: rgba(220, 184, 92, 0.9);
+}
+
+.node:focus-visible,
+.connections button:focus-visible,
+.themeBar button:focus-visible {
+  outline: 3px solid #f0cf7a;
+  outline-offset: 4px;
+}
+
+.node:focus-visible {
+  transform: translate(-50%, -50%) scale(1.04);
+}
+
+.node span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.62rem;
+}
+
+.node strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.node small {
+  display: block;
+  margin-top: 10px;
+  color: #7798a4;
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  font-size: .55rem;
+}
+
+.centerNode {
+  width: 210px;
+  min-height: 130px;
+  text-align: center;
+  border-radius: 999px;
+  display: grid;
+  place-content: center;
+  background:
+    radial-gradient(circle, rgba(176, 138, 58, 0.22), rgba(7, 17, 28, 0.96) 68%);
+  box-shadow: 0 0 80px rgba(176, 138, 58, 0.18);
+}
+
+.activeNode {
+  border-color: rgba(220, 184, 92, 1);
+  box-shadow: 0 0 32px rgba(176, 138, 58, 0.24);
+}
+
+.dimmed {
+  opacity: 0.34;
+}
+
+.ruleBox {
+  margin-top: 24px;
+
+  padding: 18px;
+
+  border-left: 3px solid var(--gold);
+
+  background:
+    rgba(176, 138, 58, 0.08);
+}
+
+.ruleLabel {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: var(--gold);
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.18em;
+
+  font-size: 0.7rem;
+}
+
+.ruleText {
+  margin: 0;
+
+  color: var(--ivory);
+
+  line-height: 1.7;
+
+  font-style: italic;
+}
+
+.questionsBox {
+  margin-top: 24px;
+
+  padding: 18px;
+
+  background:
+    rgba(255,255,255,.03);
+
+  border:
+    1px solid rgba(176,138,58,.15);
+}
+
+.questionsLabel {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: var(--gold);
+
+  text-transform: uppercase;
+
+  letter-spacing: .18em;
+
+  font-size: .7rem;
+}
+
+.questionsList {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.questionsList li {
+  margin-bottom: 10px;
+
+  color: var(--muted);
+
+  line-height: 1.6;
+}
+
+.themeBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.themeBar > p {
+  align-self: center;
+  margin: 0 8px 0 0;
+  color: #91abb4;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: .57rem;
+}
+
+.themeBar button {
+  padding: 10px 16px;
+  border: 1px solid rgba(176,138,58,.25);
+  background: rgba(255,255,255,.03);
+  color: var(--ivory);
+  cursor: pointer;
+}
+
+.activeThemeButton {
+  border-color: rgba(220,184,92,.9) !important;
+  background: rgba(176,138,58,.18) !important;
+}
+
+.hiddenNode {
+  opacity: .15;
+  filter: grayscale(1);
+  pointer-events: none;
+}
+
+.node:disabled {
+  cursor: default;
+}
+
+.discoveryNote {
+  display: grid;
+  grid-template-columns: 130px minmax(190px, .7fr) 1fr;
+  align-items: baseline;
+  gap: 24px;
+  padding: 22px 24px;
+  border: 1px solid rgba(176, 138, 58, .18);
+  border-top: 0;
+  background: linear-gradient(90deg, rgba(176, 138, 58, .07), rgba(28, 67, 82, .08));
+}
+
+.discoveryNote p,
+.discoveryNote h3,
+.discoveryNote span,
+.discoveryNote div {
+  margin: 0;
+}
+
+.discoveryNote p {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: .56rem;
+}
+
+.discoveryNote h3 {
+  color: var(--ivory);
+  font: 400 1.25rem/1.15 var(--font-serif);
+}
+
+.discoveryNote span {
+  display: block;
+  color: var(--muted);
+  font-size: .77rem;
+  line-height: 1.6;
+}
+
+.discoveryNote a {
+  display: inline-block;
+  margin-top: 9px;
+  color: var(--gold);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .55rem;
+}
+
+.discoveryNote a:hover {
+  text-decoration: underline;
+}
+
+.panel {
+  padding: 28px;
+  border: 1px solid rgba(176, 138, 58, 0.18);
+  background:
+    linear-gradient(180deg, rgba(232, 223, 202, 0.05), transparent),
+    rgba(7, 17, 28, 0.92);
+}
+
+.panel > span {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+}
+
+.panel h2 {
+  margin: 14px 0 16px;
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.panel p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.connections {
+  margin-top: 34px;
+}
+
+.connections h3 {
+  margin: 0 0 14px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.74rem;
+}
+
+.connections button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 14px;
+  border: 1px solid rgba(176, 138, 58, 0.18);
+  background: rgba(232, 223, 202, 0.04);
+  color: var(--ivory);
+  text-align: left;
+  cursor: pointer;
+}
+
+.connections button:hover {
+  border-color: rgba(176, 138, 58, 0.65);
+}
+
+.connections strong {
+  display: block;
+  margin-bottom: 5px;
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+.connections button span {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+@media (max-width: 1000px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .map {
+    min-height: 680px;
+  }
+}
+
+@media (max-width: 760px) {
+  .discoveryNote {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+}
+
+@media (max-width: 680px) {
+  .page {
+    padding-inline: 18px;
+  }
+
+  .map {
+    display: grid;
+    gap: 10px;
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .mapToolbar {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .node {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    width: 100%;
+    min-height: 72px;
+    transform: none;
+  }
+
+  .centerNode {
+    width: 100%;
+    min-height: 96px;
+    border-radius: 0;
+  }
+
+  .node:hover,
+  .node:focus-visible {
+    transform: none;
+  }
+
+  .hiddenNode {
+    display: none;
+  }
+
+  .svg,
+  .map::before,
+  .map::after {
+    display: none;
+  }
+
+  .panel {
+    padding: 22px;
+  }
+
+  .mapIndex {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .node,
+  .panel,
+  .themeBar button,
+  .connections button {
+    border-color: ButtonText;
+  }
+
+  .activeNode,
+  .activeThemeButton {
+    outline: 3px solid Highlight;
+  }
+}

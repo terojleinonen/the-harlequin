@@ -1,0 +1,20 @@
+{
+  "id": "actor-reports",
+  "type": "event",
+  "name": "The Actor Reports",
+  "date": "1978",
+  "status": "Unverified",
+  "summary": "Multiple theater employees report a performer appearing in productions despite never appearing on payroll.",
+  "image": "/images/events/actor-reports-detail-v1.webp",
+  "relatedCharacters": [
+    "evelyn-bishop",
+    "elias-mercer"
+  ],
+  "relatedLocations": [
+    "grand-meridian",
+    "costume-vault"
+  ],
+  "relatedArtifacts": [
+    "costume-ledger"
+  ]
+}

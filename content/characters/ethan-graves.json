@@ -1,0 +1,42 @@
+{
+  "id": "ethan-graves",
+  "type": "character",
+  "name": "Ethan Graves",
+  "age": 42,
+  "occupation": "Former FBI Behavioral Analyst",
+  "status": "Active",
+  "mask": "The Rational Man",
+  "truth": "He never escaped Mercy Harbor.",
+  "summary": "Returned to Mercy Harbor after twenty-four years. Ethan believes he is investigating a case, but the case is slowly investigating him.",
+  "image": "/images/characters/ethan-graves-campaign-v1.webp",
+  "symbol": "Harbor",
+  "color": "Slate Blue",
+  "arc": {
+    "start": "Investigator",
+    "middle": "Witness",
+    "end": "Survivor"
+  },
+  "coreWound": "A childhood memory connected to the Night of Ashes.",
+  "greatestFear": "Losing control.",
+  "greatestDesire": "Understanding what happened.",
+  "relatedCharacters": [
+    "sarah-holt",
+    "noah-bishop",
+    "evelyn-bishop",
+    "elias-mercer"
+  ],
+  "relatedLocations": [
+    "grand-meridian",
+    "harbor-district"
+  ],
+  "relatedEvents": [
+    "night-of-ashes"
+  ],
+  "relatedArtifacts": [
+    "theater-keys",
+    "missing-photograph"
+  ],
+  "quotes": [
+    "You can leave a place. You cannot leave what it made of you."
+  ]
+}

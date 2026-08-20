@@ -1,0 +1,25 @@
+<svg
+  viewBox="0 0 64 64"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <g
+    fill="none"
+    stroke="#21160e"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <!-- hill -->
+    <path d="M8 50C18 44 26 42 32 42C38 42 46 44 56 50" />
+
+    <!-- gravestone -->
+    <path d="M24 42V24C24 18 28 14 32 14C36 14 40 18 40 24V42" />
+
+    <!-- cross -->
+    <path d="M32 8V20" />
+    <path d="M26 14H38" />
+
+    <!-- base -->
+    <path d="M22 42H42" />
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "id": "costume-vault-inventory",
+  "type": "document",
+  "classification": "Archive",
+  "title": "Costume Vault Inventory",
+  "date": "1987-09-22",
+  "status": "Complete",
+  "author": "Evelyn Bishop",
+  "summary": "Inventory of costumes and masks stored within the vault.",
+  "image": "/images/documents/costume-vault-inventory-v1.webp",
+  "content": "Inventory includes worker uniforms, ceremonial garments, historical costumes, and one entry labeled THE ACTOR. No performer is associated with the record.",
+  "relatedCharacters": ["evelyn-bishop"],
+  "relatedLocations": ["costume-vault"],
+  "relatedEvents": ["actor-reports"],
+  "relatedArtifacts": ["costume-ledger"]
+}

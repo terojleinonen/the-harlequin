@@ -1,0 +1,36 @@
+{
+  "name": "harlequin-archive",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.5.1",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "check:links": "node scripts/check-links.mjs",
+    "optimize:assets": "node scripts/optimize-release-assets.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.8",
+    "@react-three/fiber": "^9.7.0",
+    "framer-motion": "^12.0.0",
+    "fuse.js": "^7.0.0",
+    "next": "^16.2.11",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "baseline-browser-mapping": "^2.10.38",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.0.0",
+    "typescript": "^5.8.0"
+  }
+}

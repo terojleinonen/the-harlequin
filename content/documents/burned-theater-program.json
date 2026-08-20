@@ -1,0 +1,16 @@
+{
+  "id": "burned-theater-program",
+  "type": "document",
+  "classification": "Artifact",
+  "title": "Recovered Theater Program",
+  "date": "1987-10-14",
+  "status": "Partial",
+  "author": "Grand Meridian Theater",
+  "summary": "Partially burned program recovered from the ruins.",
+  "image": "/images/documents/burned-theater-program-v1.webp",
+  "content": "Visible text includes cast members, advertisements, and the phrase FINAL PERFORMANCE. One listed performer cannot be matched to payroll or casting records.",
+  "relatedCharacters": [],
+  "relatedLocations": ["grand-meridian"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": ["burned-program"]
+}

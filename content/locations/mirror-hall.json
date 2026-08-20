@@ -1,0 +1,29 @@
+{
+  "id": "mirror-hall",
+  "type": "location",
+  "name": "Mirror Hall",
+  "district": "Boardwalk District",
+  "constructed": 1931,
+  "status": "Sealed",
+  "summary": "A flooded maze of mirrors beneath the Boardwalk. Originally a carnival attraction, now one of Mercy Harbor most mysterious locations.",
+  "image": "/locations/mirror-hall-v2.jpeg",
+  "symbol": "Reflection",
+  "rules": [
+    "No two witness accounts fully agree.",
+    "Reflections reveal interpretation, not appearance.",
+    "Every visitor describes a different experience."
+  ],
+  "relatedCharacters": [
+    "noah-bishop",
+    "evelyn-bishop",
+    "elias-mercer"
+  ],
+  "relatedEvents": [
+    "night-of-ashes",
+    "false-witness-events"
+  ],
+  "relatedArtifacts": [
+    "missing-photograph",
+    "pocket-watch"
+  ]
+}

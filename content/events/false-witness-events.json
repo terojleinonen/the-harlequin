@@ -1,0 +1,18 @@
+{
+  "id": "false-witness-events",
+  "type": "event",
+  "name": "False Witness Events",
+  "date": "1956",
+  "status": "Fragmentary",
+  "summary": "Church records describe a period of public confessions and social collapse attributed to a figure called The False Witness.",
+  "image": "/images/events/false-witness-events-detail-v1.webp",
+  "relatedCharacters": [
+    "elias-mercer"
+  ],
+  "relatedLocations": [
+    "mirror-hall"
+  ],
+  "relatedArtifacts": [
+    "missing-photograph"
+  ]
+}

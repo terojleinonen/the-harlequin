@@ -1,0 +1,31 @@
+{
+  "id": "missing-photograph-analysis",
+  "type": "document",
+  "classification": "Evidence",
+  "title": "Missing Photograph Analysis",
+  "date": "1987-10-22",
+  "status": "Incomplete",
+  "author": "Mercy Harbor Sheriff's Department",
+  "summary": "Comparison notes for two conflicting prints recovered after the Night of Ashes.",
+  "image": "/images/documents/missing-photograph-analysis-v1.webp",
+  "content": "Two photographic prints carry the same archive number but show conflicting details. The original negatives have not been located. Image copies remain withheld pending clearance.",
+
+  "differences": [
+    {
+      "title": "Unknown Figure",
+      "description": "Visible in Copy B but absent in Copy A."
+    },
+    {
+      "title": "Window Light",
+      "description": "Second floor light appears only in Copy B."
+    },
+    {
+      "title": "Reflection",
+      "description": "Reflection visible in one version only."
+    }
+  ],
+  "relatedCharacters": [],
+  "relatedLocations": ["grand-meridian"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": ["missing-photograph"]
+}

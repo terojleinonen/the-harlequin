@@ -1,0 +1,14 @@
+{
+  "id": "locked-box",
+  "type": "artifact",
+  "name": "Locked Box",
+  "status": "Unopened",
+  "image": "/images/artifacts/locked-box-detail-v1.webp",
+  "description": "A box marked 1987 and kept hidden among Evelyn Bishop belongings.",
+  "relatedCharacters": [
+    "evelyn-bishop"
+  ],
+  "relatedEvents": [
+    "night-of-ashes"
+  ]
+}

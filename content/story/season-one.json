@@ -1,0 +1,112 @@
+{
+  "id": "season-one",
+  "title": "Season One",
+  "subtitle": "The Cost of Truth",
+  "logline": "Mercy Harbor begins to unravel when the truth buried beneath the Grand Meridian Theater starts returning through memory, performance, and denial.",
+  "episodes": [
+    {
+      "id": "s01e01",
+      "number": 1,
+      "image": "/images/episodes/s01e01-light-on-the-hill-v1.webp",
+      "imageAlt": "Two figures face the illuminated stage inside the dark, abandoned Grand Meridian Theater.",
+      "title": "The Light on the Hill",
+      "status": "Treatment Complete",
+      "summary": "Ethan Graves returns to Mercy Harbor after a death is discovered on the Grand Meridian stage.",
+      "themes": ["denial", "memory"],
+      "mythology": ["grand-meridian", "harlequin", "night-of-ashes"],
+      "characters": ["ethan-graves", "sarah-holt", "elias-mercer"],
+      "locations": ["grand-meridian", "harbor-district"]
+    },
+    {
+      "id": "s01e02",
+      "number": 2,
+      "image": "/images/episodes/s01e02-costume-vault-v1.webp",
+      "imageAlt": "Evelyn and Noah examine a water-damaged black costume inside the theater vault.",
+      "title": "The Costume Vault",
+      "status": "Treatment Complete",
+      "summary": "Evelyn reveals the theater preserved more than costumes; it preserved roles Mercy Harbor refuses to abandon.",
+      "themes": ["identity", "performance"],
+      "mythology": ["costume-vault", "harlequin"],
+      "characters": ["evelyn-bishop", "noah-bishop", "elias-mercer"],
+      "locations": ["costume-vault", "grand-meridian"]
+    },
+    {
+      "id": "s01e03",
+      "number": 3,
+      "image": "/images/episodes/s01e03-mirror-hall-v1.webp",
+      "imageAlt": "Sarah and Noah search a damp underground corridor crowded with mismatched mirrors.",
+      "title": "Mirror Hall",
+      "status": "Treatment Complete",
+      "summary": "Noah discovers inconsistencies in old photographs leading to the sealed Mirror Hall beneath the Boardwalk.",
+      "themes": ["identity", "truth"],
+      "mythology": ["mirror-hall", "missing-photograph-analysis"],
+      "characters": ["noah-bishop", "sarah-holt"],
+      "locations": ["mirror-hall", "library-archive"]
+    },
+    {
+      "id": "s01e04",
+      "number": 4,
+      "image": "/images/episodes/s01e04-audience-v1.webp",
+      "imageAlt": "Ethan listens to a reel-to-reel recording while a ghostly theater audience appears behind glass.",
+      "title": "The Audience",
+      "status": "Treatment Complete",
+      "summary": "Witness accounts from 1987 contradict one another, suggesting the final performance may never have ended.",
+      "themes": ["memory", "denial"],
+      "mythology": ["night-of-ashes", "burned-program"],
+      "characters": ["ethan-graves", "evelyn-bishop"],
+      "locations": ["grand-meridian"]
+    },
+    {
+      "id": "s01e05",
+      "number": 5,
+      "image": "/images/episodes/s01e05-room-17-v1.webp",
+      "imageAlt": "Ethan examines a film canister in a narrow evidence room lined with tagged costumes and boxes.",
+      "title": "Room 17",
+      "status": "Treatment Complete",
+      "summary": "A municipal record reveals a room that should not exist, and Elias becomes impossible to place in time.",
+      "themes": ["truth", "denial"],
+      "mythology": ["room-17", "elias-mercer"],
+      "characters": ["elias-mercer", "sarah-holt", "ethan-graves"],
+      "locations": ["room-17", "grand-meridian"]
+    },
+    {
+      "id": "s01e06",
+      "number": 6,
+      "image": "/images/episodes/s01e06-smiling-sailor-v1.webp",
+      "imageAlt": "Noah and Father Michael study an old photograph of sailors on a light table in the archive.",
+      "title": "The Smiling Sailor",
+      "status": "Treatment Complete",
+      "summary": "Noah traces the phenomenon back to 1889 and realizes Mercy Harbor did not create the Harlequin — it inherited it.",
+      "themes": ["memory", "performance"],
+      "mythology": ["harlequin", "smiling-sailor-discovery"],
+      "characters": ["noah-bishop", "evelyn-bishop"],
+      "locations": ["harbor-district", "library-archive"]
+    },
+    {
+      "id": "s01e07",
+      "number": 7,
+      "image": "/images/episodes/s01e07-final-performance-v1.webp",
+      "imageAlt": "Mercy Harbor residents gather with theater tickets outside the glowing Grand Meridian on a rainy night.",
+      "title": "The Final Performance",
+      "status": "Treatment Complete",
+      "summary": "The town's oldest lies surface as the Grand Meridian appears to prepare for a performance no one scheduled.",
+      "themes": ["performance", "truth"],
+      "mythology": ["grand-meridian", "harlequin", "burned-program"],
+      "characters": ["ethan-graves", "sarah-holt", "evelyn-bishop", "elias-mercer"],
+      "locations": ["grand-meridian", "costume-vault"]
+    },
+    {
+      "id": "s01e08",
+      "number": 8,
+      "image": "/images/episodes/s01e08-curtain-v1.webp",
+      "imageAlt": "A lone man turns toward the camera in the dark Grand Meridian auditorium as a projector lights the closed curtain.",
+      "title": "Curtain",
+      "status": "Treatment Complete",
+      "summary": "Mercy Harbor finally sees what it has been performing for forty years.",
+      "themes": ["truth", "identity", "denial"],
+      "mythology": ["harlequin", "mirror-hall", "night-of-ashes"],
+      "characters": ["ethan-graves", "sarah-holt", "noah-bishop", "evelyn-bishop", "elias-mercer"],
+      "locations": ["grand-meridian", "mirror-hall"]
+    }
+  ]
+}

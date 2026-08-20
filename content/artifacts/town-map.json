@@ -1,0 +1,16 @@
+{
+  "id": "town-map",
+  "type": "artifact",
+  "name": "Mercy Harbor Survey Map",
+  "status": "Annotated",
+  "image": "/images/artifacts/town-map-detail-v1.webp",
+  "description": "A map of Mercy Harbor marked with tunnels, discrepancies, and unresolved locations.",
+  "relatedCharacters": [
+    "noah-bishop"
+  ],
+  "relatedLocations": [
+    "grand-meridian",
+    "mirror-hall",
+    "room-17"
+  ]
+}

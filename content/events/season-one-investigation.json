@@ -1,0 +1,21 @@
+{
+  "id": "season-one-investigation",
+  "type": "event",
+  "name": "Season One Investigation",
+  "date": "2026",
+  "status": "Active",
+  "summary": "The active investigation into theatrical deaths, altered records, and the reopening of Mercy Harbor oldest wounds.",
+  "image": "/images/events/season-one-investigation-detail-v1.webp",
+  "relatedCharacters": [
+    "ethan-graves",
+    "sarah-holt",
+    "noah-bishop"
+  ],
+  "relatedLocations": [
+    "sheriffs-office",
+    "grand-meridian"
+  ],
+  "relatedArtifacts": [
+    "evidence-box"
+  ]
+}

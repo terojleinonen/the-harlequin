@@ -1,0 +1,14 @@
+{
+  "id": "maintenance-ledger",
+  "type": "artifact",
+  "name": "Maintenance Ledger",
+  "status": "Incomplete",
+  "image": "/images/artifacts/maintenance-ledger-detail-v1.webp",
+  "description": "A handwritten maintenance log with entries that appear to span more years than Elias Mercer can account for.",
+  "relatedCharacters": [
+    "elias-mercer"
+  ],
+  "relatedLocations": [
+    "grand-meridian"
+  ]
+}

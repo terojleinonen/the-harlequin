@@ -1,0 +1,41 @@
+.section {
+  padding: 120px clamp(24px,5vw,80px);
+  background:
+    linear-gradient(
+      180deg,
+      #07111b,
+      #04080d
+    );
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 48px;
+}
+
+.header p {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: .2em;
+  font-size: .75rem;
+}
+
+.header h2 {
+  margin: 12px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem,6vw,5rem);
+  font-weight: 400;
+}
+
+.divider {
+  display: block;
+  width: 220px;
+  margin: 22px auto 18px;
+  opacity: 0.9;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 48px;
+}

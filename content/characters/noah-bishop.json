@@ -1,0 +1,45 @@
+{
+  "id": "noah-bishop",
+  "type": "character",
+  "name": "Noah Bishop",
+  "age": 17,
+  "occupation": "Student",
+  "status": "Active",
+  "mask": "The Observer",
+  "truth": "Knowing changes people.",
+  "summary": "A quiet teenager who has spent years documenting Mercy Harbor forgotten history. Noah notices patterns others ignore and becomes one of the first people to recognize the connections surrounding the Night of Ashes.",
+  "image": "/images/characters/noah-bishop-campaign-v1.webp",
+  "symbol": "Bicycle",
+  "color": "Soft Gray",
+  "arc": {
+    "start": "Observer",
+    "middle": "Researcher",
+    "end": "Witness"
+  },
+  "coreWound": "Feeling invisible.",
+  "greatestFear": "Being ignored.",
+  "greatestDesire": "Understanding.",
+  "relatedCharacters": [
+    "ethan-graves",
+    "evelyn-bishop",
+    "sarah-holt"
+  ],
+  "relatedLocations": [
+    "library-archive",
+    "grand-meridian",
+    "mirror-hall"
+  ],
+  "relatedEvents": [
+    "night-of-ashes",
+    "smiling-sailor-discovery"
+  ],
+  "relatedArtifacts": [
+    "research-notebook",
+    "town-map",
+    "missing-photograph"
+  ],
+  "quotes": [
+    "People do not forget things. They rewrite them.",
+    "Every story leaves evidence."
+  ]
+}

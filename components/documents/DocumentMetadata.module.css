@@ -1,0 +1,27 @@
+.metadata dl {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 24px;
+
+  margin:
+    40px 0;
+}
+
+.metadata dt {
+  font-size: .65rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: .15em;
+
+  opacity: .7;
+}
+
+.metadata dd {
+  margin-top: 6px;
+
+  font-weight: 600;
+}

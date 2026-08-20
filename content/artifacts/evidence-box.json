@@ -1,0 +1,14 @@
+{
+  "id": "evidence-box",
+  "type": "artifact",
+  "name": "Evidence Box",
+  "status": "Restricted",
+  "image": "/images/artifacts/evidence-box-detail-v1.webp",
+  "description": "A sealed evidence box containing materials from the reopened investigation.",
+  "relatedCharacters": [
+    "sarah-holt"
+  ],
+  "relatedEvents": [
+    "season-one-investigation"
+  ]
+}

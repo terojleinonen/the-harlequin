@@ -1,0 +1,58 @@
+.panel {
+  margin-top: 40px;
+
+  padding: 24px;
+
+  border: 1px solid rgba(176,138,58,.18);
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(232,223,202,.05),
+      transparent
+    );
+}
+
+.panel h2 {
+  margin: 0 0 20px;
+
+  font-family: var(--font-serif);
+
+  font-size: 1.8rem;
+
+  font-weight: 400;
+}
+
+.group {
+  margin-bottom: 24px;
+}
+
+.group:last-child {
+  margin-bottom: 0;
+}
+
+.group h3 {
+  margin: 0 0 10px;
+
+  color: var(--gold);
+
+  text-transform: uppercase;
+
+  letter-spacing: .16em;
+
+  font-size: .72rem;
+}
+
+.group a {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: var(--ivory);
+
+  text-decoration: none;
+}
+
+.group a:hover {
+  color: var(--gold);
+}

@@ -1,0 +1,34 @@
+{
+  "series": {
+    "title": "The Harlequin",
+    "setting": "Mercy Harbor, a fictional New England harbor town",
+    "presentYear": 2026
+  },
+  "chronology": [
+    { "id": "smiling-sailor", "year": 1889, "label": "The Smiling Sailor reports", "source": { "label": "Harbor records", "certainty": "contested", "revealAfter": "s01e06" } },
+    { "id": "grand-meridian-construction", "year": 1924, "label": "Construction of the Grand Meridian begins", "source": { "label": "Municipal plans", "certainty": "verified", "revealAfter": "preseason" } },
+    { "id": "grand-meridian-opening", "year": 1927, "label": "The Grand Meridian opens", "source": { "label": "Theater archive", "certainty": "verified", "revealAfter": "preseason" } },
+    { "id": "stranger", "year": 1931, "label": "The Stranger sightings", "source": { "label": "Newspaper archive", "certainty": "contested", "revealAfter": "s01e06" } },
+    { "id": "false-witness", "year": 1956, "label": "The False Witness accounts", "source": { "label": "Court records", "certainty": "contested", "revealAfter": "s01e06" } },
+    { "id": "actor", "year": 1978, "label": "The Actor performance", "source": { "label": "Private collection", "certainty": "unknown", "revealAfter": "s01e06" } },
+    { "id": "night-of-ashes", "year": 1987, "date": "1987-10-14", "label": "Night of Ashes", "source": { "label": "Fire and witness records", "certainty": "contested", "revealAfter": "preseason" } },
+    { "id": "season-one", "year": 2026, "label": "The Harlequin investigation", "source": { "label": "Mercy Harbor case archive", "certainty": "verified", "revealAfter": "preseason" } }
+  ],
+  "episodes": [
+    { "id": "s01e01", "number": 1, "title": "The Light on the Hill", "publicSummary": "Ethan Graves returns to Mercy Harbor when Matthew Vale is found dead on the Grand Meridian stage." },
+    { "id": "s01e02", "number": 2, "title": "The Costume Vault", "publicSummary": "A sealed costume vault reveals that Mercy Harbor has been preserving roles as carefully as evidence." },
+    { "id": "s01e03", "number": 3, "title": "Mirror Hall", "publicSummary": "Altered photographs lead the investigation toward a hidden chamber beneath the theater." },
+    { "id": "s01e04", "number": 4, "title": "The Audience", "publicSummary": "Contradictory testimony suggests the Grand Meridian's final performance never truly ended." },
+    { "id": "s01e05", "number": 5, "title": "Room 17", "publicSummary": "A room absent from public plans forces Sarah and Ethan to question who controls the town's record." },
+    { "id": "s01e06", "number": 6, "title": "The Smiling Sailor", "publicSummary": "The trail reaches 1889, proving the presence beneath Mercy Harbor predates the theater." },
+    { "id": "s01e07", "number": 7, "title": "The Final Performance", "publicSummary": "As the town gathers, the Grand Meridian prepares a performance no one admits to scheduling." },
+    { "id": "s01e08", "number": 8, "title": "Curtain", "publicSummary": "Mercy Harbor must choose between repeating its oldest role and releasing the truth." }
+  ],
+  "historicalManifestations": [
+    { "year": 1889, "name": "The Smiling Sailor", "source": { "label": "Harbor records", "certainty": "contested", "revealAfter": "s01e06" } },
+    { "year": 1931, "name": "The Stranger", "source": { "label": "Newspaper archive", "certainty": "contested", "revealAfter": "s01e06" } },
+    { "year": 1956, "name": "The False Witness", "source": { "label": "Court records", "certainty": "contested", "revealAfter": "s01e06" } },
+    { "year": 1978, "name": "The Actor", "source": { "label": "Private collection", "certainty": "unknown", "revealAfter": "s01e06" } },
+    { "year": 2026, "name": "The Harlequin", "source": { "label": "Season One investigation", "certainty": "verified", "revealAfter": "s01e01" } }
+  ]
+}

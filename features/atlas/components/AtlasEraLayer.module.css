@@ -1,0 +1,26 @@
+.layer { pointer-events: none; }
+.pastWash { fill: #8d6b32; opacity: .1; mix-blend-mode: screen; }
+.theaterGlow { fill: #d0a64d; opacity: .22; filter: blur(18px); }
+.openTheater { fill: rgba(111, 84, 40, .52); stroke: #f0d383; stroke-width: 6; }
+.marqueeBeam { stroke: #f3d991; stroke-width: 16; opacity: .25; filter: blur(5px); }
+.performanceLabel,.archiveNote,.condemnedLabel { fill: #e2d2a5; font: 12px Arial, sans-serif; letter-spacing: 2px; }
+.streetLights { fill: #f1d482; }
+.lampHalo { opacity: .18; filter: blur(4px); }
+.lostBuildings { fill: rgba(116, 101, 70, .72); stroke: #d2c18f; stroke-width: 2; }
+.evacuationRoute,.responseRoute { fill: none; stroke-linecap: round; stroke-dasharray: 10 9; }
+.evacuationRoute { stroke: #e6cf89; stroke-width: 4; }
+.responseRoute { stroke: #a65742; stroke-width: 5; }
+.present { opacity: .9; }
+.condemnedZone { fill: rgba(128, 43, 33, .08); stroke: #b46b55; stroke-width: 3; stroke-dasharray: 14 10; }
+.hazardHatch { stroke: #9f5b4a; stroke-width: 2; opacity: .3; }
+.condemnedLabel { fill: #c48972; }
+.surveyParcels { fill: rgba(155, 139, 94, .08); stroke: #a99a70; stroke-width: 2; stroke-dasharray: 8 7; }
+.cameraMarks { fill: #101719; stroke: #b7ae8d; stroke-width: 2; opacity: .8; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .past,.present { animation: reveal .45s ease both; }
+  .theaterGlow { animation: marquee 3.4s ease-in-out infinite alternate; }
+}
+
+@keyframes reveal { from { opacity: 0; } }
+@keyframes marquee { from { opacity: .15; } to { opacity: .28; } }

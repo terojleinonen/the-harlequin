@@ -1,0 +1,14 @@
+{
+  "id": "town-hall",
+  "type": "location",
+  "name": "Town Hall",
+  "district": "Old Town",
+  "status": "Active",
+  "summary": "The public face of Mercy Harbor and the place where official stories are preserved.",
+  "image": "/images/locations/town-hall-detail-v1.webp",
+  "symbol": "Clock",
+  "relatedCharacters": [
+    "sarah-holt",
+    "victor-shaw"
+  ]
+}

@@ -1,0 +1,37 @@
+.card {
+    margin: 36px 28px;
+}
+
+.card::before {
+    content: "";
+
+    display: block;
+
+    height: 1px;
+
+    margin-bottom: 28px;
+
+    background: rgba(176,138,58,.12);
+}
+
+.label {
+  display: block;
+
+  margin-bottom: 20px;
+
+  color: var(--gold);
+
+  font-size: .68rem;
+
+  letter-spacing: .18em;
+
+  text-transform: uppercase;
+}
+
+.rows {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}

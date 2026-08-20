@@ -1,0 +1,15 @@
+.icon {
+  display: block;
+
+  flex-shrink: 0;
+
+  opacity: .9;
+
+  user-select: none;
+
+  pointer-events: none;
+
+  transition:
+    opacity .25s ease,
+    transform .25s ease;
+}

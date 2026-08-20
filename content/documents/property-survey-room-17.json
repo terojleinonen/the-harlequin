@@ -1,0 +1,16 @@
+{
+  "id": "property-survey-room-17",
+  "type": "document",
+  "classification": "Municipal",
+  "title": "Property Survey Revision 12B",
+  "date": "1979-04-12",
+  "status": "Restricted",
+  "author": "Mercy Harbor Planning Office",
+  "summary": "Architectural discrepancy involving Room 17.",
+  "image": "/images/documents/property-survey-room-17-v1.webp",
+  "content": "Blueprint revision references Room 17 in the northeast service corridor. Subsequent revisions omit the room entirely. No explanation is attached to the file.",
+  "relatedCharacters": ["elias-mercer"],
+  "relatedLocations": ["room-17", "grand-meridian"],
+  "relatedEvents": [],
+  "relatedArtifacts": []
+}

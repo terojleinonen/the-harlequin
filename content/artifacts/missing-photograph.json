@@ -1,0 +1,19 @@
+{
+  "id": "missing-photograph",
+  "type": "artifact",
+  "name": "Missing Photograph",
+  "status": "Disputed",
+  "image": "/images/artifacts/missing-photograph-detail-v1.webp",
+  "description": "A photograph that appears differently across archived copies.",
+  "relatedLocations": [
+    "mirror-hall"
+  ],
+  "relatedEvents": [
+    "smiling-sailor-discovery",
+    "false-witness-events"
+  ],
+  "notes": [
+    "Background figures vary between copies.",
+    "No original negative has been found."
+  ]
+}

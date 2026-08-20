@@ -1,0 +1,43 @@
+{
+  "id": "grand-meridian",
+  "type": "location",
+  "name": "Grand Meridian Theater",
+  "district": "Theater Hill",
+  "constructed": 1924,
+  "closed": 1987,
+  "status": "Condemned",
+  "summary": "The symbolic heart of Mercy Harbor. Once a celebrated Art Deco theater, now a decaying monument overlooking the town.",
+  "image": "/archive/locations/grand-meridian.jpeg",
+  "symbol": "Gold Light",
+  "areas": [
+    "auditorium",
+    "backstage",
+    "dressing-rooms",
+    "costume-vault",
+    "service-tunnels",
+    "mirror-hall",
+    "room-17"
+  ],
+  "areaImages": {
+    "backstage": "/locations/grand-meridian-backstage-v1.jpeg",
+    "costume-vault": "/locations/costume-vault-v1.jpeg",
+    "mirror-hall": "/locations/mirror-hall-v2.jpeg",
+    "room-17": "/locations/room-17-v1.jpeg"
+  },
+  "relatedCharacters": [
+    "ethan-graves",
+    "sarah-holt",
+    "noah-bishop",
+    "evelyn-bishop",
+    "elias-mercer"
+  ],
+  "relatedEvents": [
+    "night-of-ashes",
+    "actor-reports"
+  ],
+  "relatedArtifacts": [
+    "theater-keys",
+    "costume-ledger",
+    "pocket-watch"
+  ]
+}

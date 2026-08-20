@@ -1,0 +1,45 @@
+.thread {
+  position: absolute;
+  height: 2px;
+  background: #67a8bd;
+  opacity: 0.42;
+  transform-origin: left center;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* better positions for your current layout */
+
+.t1 {
+  top: 330px;
+  left: 360px;
+  width: 360px;
+  transform: rotate(9deg);
+}
+
+.t2 {
+  top: 500px;
+  left: 390px;
+  width: 380px;
+  transform: rotate(-10deg);
+}
+
+.t3 {
+  top: 470px;
+  left: 700px;
+  width: 330px;
+  transform: rotate(8deg);
+}
+
+.t4 {
+  top: 610px;
+  left: 930px;
+  width: 260px;
+  transform: rotate(-12deg);
+}
+
+@media (max-width: 1100px) {
+  .thread {
+    display: none;
+  }
+}

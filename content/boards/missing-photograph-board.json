@@ -1,0 +1,45 @@
+{
+  "id": "missing-photograph",
+  "title": "Missing Photograph",
+  "subtitle": "Archive Copies 3A–3D · Provenance Disputed",
+  "status": "Active Image Analysis",
+  "columns": [
+    {
+      "id": "people",
+      "title": "Witnesses",
+      "records": ["noah-bishop", "sarah-holt", "evelyn-bishop"]
+    },
+    {
+      "id": "places",
+      "title": "Locations",
+      "records": ["mirror-hall", "library-archive", "grand-meridian"]
+    },
+    {
+      "id": "documents",
+      "title": "Image Records",
+      "records": ["missing-photograph-analysis", "witness-statement-004", "town-gazette-1987-10-15"]
+    },
+    {
+      "id": "artifacts",
+      "title": "Source Material",
+      "records": ["missing-photograph", "research-notebook", "archive-keys"]
+    }
+  ],
+  "questions": [
+    "Why does the reflected figure appear in only two archive copies?",
+    "Who removed the original negative from the library collection?",
+    "Is the photograph changing, or are the witnesses remembering different images?"
+  ],
+  "connections": [
+    { "from": "noah-bishop", "to": "missing-photograph" },
+    { "from": "missing-photograph", "to": "mirror-hall" },
+    { "from": "library-archive", "to": "missing-photograph-analysis" },
+    { "from": "witness-statement-004", "to": "grand-meridian" }
+  ],
+  "notes": [
+    "THE NEGATIVE IS GONE",
+    "COPY 3C HAS A REFLECTION",
+    "NO TWO WITNESSES AGREE",
+    "CHECK THE MIRROR, NOT THE ROOM"
+  ]
+}

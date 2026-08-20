@@ -1,0 +1,46 @@
+{
+  "id": "evelyn-bishop",
+  "type": "character",
+  "name": "Evelyn Bishop",
+  "age": 67,
+  "occupation": "Former Costume Designer",
+  "status": "Active",
+  "mask": "The Storyteller",
+  "truth": "Silence is a choice.",
+  "summary": "Former costume designer for the Grand Meridian Theater. Evelyn has spent decades preserving costumes, records, and memories from Mercy Harbor past while avoiding the truth about what she witnessed during the Night of Ashes.",
+  "image": "/images/characters/evelyn-bishop-campaign-v1.webp",
+  "symbol": "Lantern",
+  "color": "Burgundy",
+  "arc": {
+    "start": "Keeper",
+    "middle": "Witness",
+    "end": "Confessor"
+  },
+  "coreWound": "Remaining silent for forty years.",
+  "greatestFear": "Remembering everything.",
+  "greatestDesire": "Forgiveness.",
+  "relatedCharacters": [
+    "noah-bishop",
+    "ethan-graves",
+    "elias-mercer",
+    "father-michael-kane"
+  ],
+  "relatedLocations": [
+    "costume-vault",
+    "grand-meridian",
+    "mirror-hall"
+  ],
+  "relatedEvents": [
+    "night-of-ashes",
+    "actor-reports"
+  ],
+  "relatedArtifacts": [
+    "costume-ledger",
+    "archive-keys",
+    "locked-box"
+  ],
+  "quotes": [
+    "Every costume remembers who wore it.",
+    "The theater kept our secrets because we asked it to."
+  ]
+}

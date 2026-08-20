@@ -1,0 +1,45 @@
+.evidence {
+  position: relative;
+}
+
+.label {
+  display: inline-block;
+
+  background: #b11;
+
+  color: white;
+
+  padding: 8px 12px;
+
+  margin-bottom: 24px;
+
+  transform: rotate(-3deg);
+}
+
+.note {
+  font-family: "Courier New", monospace;
+
+  line-height: 1.9;
+}
+
+.annotations {
+  display: flex;
+
+  gap: 16px;
+
+  flex-wrap: wrap;
+
+  margin-top: 32px;
+}
+
+.annotations div {
+  border: 2px solid #b11;
+
+  padding: 8px 12px;
+
+  color: #b11;
+
+  transform: rotate(
+    calc(-3deg + var(--rotation, 0deg))
+  );
+}

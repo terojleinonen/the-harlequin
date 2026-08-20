@@ -1,0 +1,19 @@
+{
+  "id": "smiling-sailor-discovery",
+  "type": "event",
+  "name": "The Smiling Sailor Discovery",
+  "date": "1889",
+  "status": "Folklore",
+  "summary": "The oldest known account of the phenomenon, tied to a sailor who returned from sea knowing secrets he should not have known.",
+  "image": "/images/events/smiling-sailor-discovery-detail-v1.webp",
+  "relatedCharacters": [
+    "noah-bishop"
+  ],
+  "relatedLocations": [
+    "harbor-district",
+    "library-archive"
+  ],
+  "relatedArtifacts": [
+    "missing-photograph"
+  ]
+}

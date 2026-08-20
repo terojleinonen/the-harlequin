@@ -1,0 +1,12 @@
+{
+  "id": "pocket-watch",
+  "type": "artifact",
+  "name": "Melted Pocket Watch",
+  "status": "Recovered",
+  "image": "/archive/artifacts/melted-pocket-watch.jpeg",
+  "description": "Recovered from the ruins of the Grand Meridian.",
+  "stoppedAt": "23:17",
+  "relatedEvents": [
+    "night-of-ashes"
+  ]
+}

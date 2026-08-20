@@ -1,0 +1,45 @@
+{
+  "id": "room-17",
+  "title": "Room 17",
+  "subtitle": "Municipal Revision 12B · 1979–2026",
+  "status": "Active Spatial Investigation",
+  "columns": [
+    {
+      "id": "people",
+      "title": "People",
+      "records": ["elias-mercer", "sarah-holt", "ethan-graves"]
+    },
+    {
+      "id": "places",
+      "title": "Locations",
+      "records": ["room-17", "grand-meridian", "town-hall"]
+    },
+    {
+      "id": "documents",
+      "title": "Plans & Records",
+      "records": ["property-survey-room-17", "maintenance-log-1987", "fire-department-report"]
+    },
+    {
+      "id": "artifacts",
+      "title": "Physical Evidence",
+      "records": ["theater-keys", "town-map", "maintenance-ledger"]
+    }
+  ],
+  "questions": [
+    "Who authorized Revision 12B, and why was the signature removed?",
+    "How can the interior extend 2.6 meters beyond the registered foundation?",
+    "Why does Elias Mercer remember a room omitted before he was born?"
+  ],
+  "connections": [
+    { "from": "elias-mercer", "to": "room-17" },
+    { "from": "room-17", "to": "property-survey-room-17" },
+    { "from": "town-map", "to": "grand-meridian" },
+    { "from": "theater-keys", "to": "room-17" }
+  ],
+  "notes": [
+    "2.6 M BEYOND FOUNDATION",
+    "WHO SIGNED 12B?",
+    "REVISION 13 REMOVES THE ROOM",
+    "ELIAS KNEW THE DOOR"
+  ]
+}

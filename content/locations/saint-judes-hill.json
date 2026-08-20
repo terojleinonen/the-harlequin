@@ -1,0 +1,14 @@
+{
+  "id": "saint-judes-hill",
+  "type": "location",
+  "name": "Saint Jude's Hill",
+  "district": "Eastern Heights",
+  "status": "Active",
+  "summary": "The high eastern district containing St. Dismas Church, its parish buildings, and Mercy Harbor Cemetery. It represents belief, judgment, and inherited guilt.",
+  "image": "/images/locations/saint-judes-hill-campaign-v1.webp",
+  "symbol": "Bell Tower",
+  "revealAfter": "preseason",
+  "relatedCharacters": ["father-michael-kane", "evelyn-bishop"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": []
+}

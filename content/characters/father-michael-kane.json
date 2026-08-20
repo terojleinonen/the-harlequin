@@ -1,0 +1,18 @@
+{
+  "id": "father-michael-kane",
+  "type": "character",
+  "name": "Father Michael Kane",
+  "occupation": "Priest of St. Dismas",
+  "status": "Active",
+  "mask": "The Believer",
+  "truth": "Faith and certainty are not the same thing.",
+  "summary": "The priest of St. Dismas provides access to sealed parish correspondence while refusing to turn Mercy Harbor's history into an easy supernatural explanation.",
+  "image": "/images/characters/father-michael-kane-campaign-v1.webp",
+  "symbol": "Unlit Candle",
+  "color": "Midnight Blue",
+  "revealAfter": "s01e03",
+  "relatedCharacters": ["evelyn-bishop", "sarah-holt"],
+  "relatedLocations": ["saint-judes-hill"],
+  "relatedEvents": ["false-witness-events", "night-of-ashes"],
+  "relatedArtifacts": []
+}

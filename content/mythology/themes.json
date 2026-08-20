@@ -1,0 +1,27 @@
+[
+  {
+    "id": "identity",
+    "title": "Identity",
+    "description": "The conflict between who people are and who they perform."
+  },
+  {
+    "id": "performance",
+    "title": "Performance",
+    "description": "Roles become reality."
+  },
+  {
+    "id": "truth",
+    "title": "Truth",
+    "description": "What remains after the performance fails."
+  },
+  {
+    "id": "memory",
+    "title": "Memory",
+    "description": "The past rewritten by belief."
+  },
+  {
+    "id": "denial",
+    "title": "Denial",
+    "description": "The stories people tell to survive."
+  }
+]

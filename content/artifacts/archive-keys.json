@@ -1,0 +1,14 @@
+{
+  "id": "archive-keys",
+  "type": "artifact",
+  "name": "Archive Keys",
+  "status": "Private",
+  "image": "/images/artifacts/archive-keys-detail-v1.webp",
+  "description": "Keys kept by Evelyn Bishop, granting access to private storage rooms and old theater archives.",
+  "relatedCharacters": [
+    "evelyn-bishop"
+  ],
+  "relatedLocations": [
+    "costume-vault"
+  ]
+}

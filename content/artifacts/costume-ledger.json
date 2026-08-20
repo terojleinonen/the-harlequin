@@ -1,0 +1,16 @@
+{
+  "id": "costume-ledger",
+  "type": "artifact",
+  "name": "Costume Ledger",
+  "status": "Archived",
+  "image": "/images/artifacts/costume-ledger-detail-v1.webp",
+  "description": "A catalog of costumes, masks, and performers spanning decades.",
+  "keeper": "evelyn-bishop",
+  "relatedLocations": [
+    "costume-vault"
+  ],
+  "relatedCharacters": [
+    "evelyn-bishop",
+    "elias-mercer"
+  ]
+}

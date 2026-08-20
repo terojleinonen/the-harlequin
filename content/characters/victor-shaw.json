@@ -1,0 +1,18 @@
+{
+  "id": "victor-shaw",
+  "type": "character",
+  "name": "Victor Shaw",
+  "occupation": "Property Developer",
+  "status": "Active",
+  "mask": "The Builder",
+  "truth": "He treats memory as an obstacle to progress.",
+  "summary": "The developer behind the Boardwalk and Grand Meridian redevelopment. Victor is dangerous not because he worships Mercy Harbor's past, but because he believes it can be erased without consequence.",
+  "image": "/images/characters/victor-shaw-campaign-v1.webp",
+  "symbol": "Demolition Plan",
+  "color": "Steel Blue",
+  "revealAfter": "s01e01",
+  "relatedCharacters": ["sarah-holt"],
+  "relatedLocations": ["town-hall", "grand-meridian", "harbor-district"],
+  "relatedEvents": ["season-one-investigation"],
+  "relatedArtifacts": ["town-map"]
+}

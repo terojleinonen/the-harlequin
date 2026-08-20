@@ -1,0 +1,64 @@
+.card {
+    display: block;
+    overflow: hidden;
+    min-height: 420px;
+    border: 1px solid rgba(232, 223, 202, .12);
+    border-radius: 2px;
+    background: linear-gradient(180deg, rgba(232, 223, 202, .07), transparent), rgba(6, 13, 18, .92);
+    color: var(--ivory);
+    text-decoration: none;
+    transition: transform 240ms ease, border-color 240ms ease, background 240ms ease
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(176, 138, 58, .46);
+    background: linear-gradient(180deg, rgba(176, 138, 58, .11), transparent), rgba(6, 13, 18, .95)
+}
+
+.imageWrap {
+    position: relative;
+    height: 245px;
+    background: #05080c
+}
+
+.placeholder{position:absolute;inset:0;display:grid;place-content:center;gap:7px;text-align:center;background:radial-gradient(circle at center,rgba(70,126,146,.2),transparent 55%),repeating-linear-gradient(0deg,rgba(139,182,196,.025) 0 1px,transparent 1px 5px),#07131c;color:#83adbb;text-transform:uppercase;letter-spacing:.15em}.placeholder span,.placeholder small{font-size:.58rem}.placeholder strong{font:400 4rem var(--font-serif);color:rgba(142,183,197,.38)}
+
+.image {
+    object-fit: cover;
+    filter: saturate(.75) contrast(1.08)
+}
+
+.characterImage {
+    object-position: center 22%;
+}
+
+.body {
+    padding: 22px
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 22px;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: .16em;
+    font-size: .68rem
+}
+
+.body h2 {
+    margin: 0 0 14px;
+    font-family: var(--font-serif);
+    font-size: 1.55rem;
+    font-weight: 500;
+    letter-spacing: .035em
+}
+
+.body p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.65;
+    font-size: .94rem
+}

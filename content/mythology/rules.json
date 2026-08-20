@@ -1,0 +1,27 @@
+[
+  {
+    "id": "rule-01",
+    "title": "Performance Creates Masks",
+    "description": "People become trapped inside roles they perform long enough."
+  },
+  {
+    "id": "rule-02",
+    "title": "Truth Weakens The Harlequin",
+    "description": "Honest self-recognition disrupts its influence."
+  },
+  {
+    "id": "rule-03",
+    "title": "Denial Strengthens It",
+    "description": "Collective avoidance allows the phenomenon to spread."
+  },
+  {
+    "id": "rule-04",
+    "title": "Memory Is Unreliable",
+    "description": "Witnesses rarely agree on key events."
+  },
+  {
+    "id": "rule-05",
+    "title": "Stories Affect Reality",
+    "description": "Repeated narratives gradually become true."
+  }
+]

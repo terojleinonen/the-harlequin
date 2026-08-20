@@ -1,0 +1,58 @@
+.card {
+  margin: 44px 28px 56px;
+
+  padding-top: 28px;
+
+  border-top:
+    1px solid rgba(
+      176,
+      138,
+      58,
+      .12
+    );
+}
+
+.label {
+  display: block;
+
+  margin-bottom: 20px;
+
+  color: var(--gold);
+
+  font-size: .68rem;
+
+  letter-spacing: .18em;
+
+  text-transform: uppercase;
+}
+
+.quote {
+  margin: 0;
+
+  color: rgba(
+    228,
+    220,
+    205,
+    .84
+  );
+
+  font-family: var(--font-serif);
+
+  font-size: 1.15rem;
+
+  line-height: 1.8;
+
+  font-style: italic;
+}
+
+.source {
+  margin-top: 18px;
+
+  color: var(--muted);
+
+  font-size: .78rem;
+
+  letter-spacing: .12em;
+
+  text-transform: uppercase;
+}

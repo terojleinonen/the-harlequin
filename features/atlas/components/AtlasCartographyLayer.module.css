@@ -1,0 +1,27 @@
+.layer { pointer-events: none; }
+.relief path { fill: none; stroke: #a3a083; stroke-width: 1.5; stroke-dasharray: 2 7; opacity: .13; }
+.creeks path { fill: none; stroke: #66858a; stroke-width: 9; stroke-linecap: round; opacity: .24; }
+.marsh path { fill: none; stroke: #718b7a; stroke-width: 2; opacity: .34; }
+.forest { fill: #263b31; stroke: #69806b; stroke-width: 1.5; opacity: .72; }
+.forest g > path:last-child { fill: none; }
+.oldTownFabric { fill: #303a34; stroke: #7d8170; stroke-width: 1; opacity: .72; }
+.hillFabric { fill: #2e3831; stroke: #777b68; stroke-width: 1; opacity: .68; }
+.landmarks { filter: drop-shadow(7px 10px 6px rgba(0,0,0,.48)); }
+.theaterShadow { fill: rgba(0,0,0,.38); }
+.theaterWall { fill: #574f3e; stroke: #b5a574; stroke-width: 2; }
+.theaterSide { fill: #3d3d35; stroke: #8d896f; stroke-width: 2; }
+.theaterRoof { fill: #71644a; stroke: #d0b979; stroke-width: 2; }
+.theaterTower { fill: #665738; stroke: #dfc170; stroke-width: 2; }
+.marquee { fill: #b08a3a; stroke: #ead18a; stroke-width: 2; }
+.church { fill: #4e5145; stroke: #b0aa8c; stroke-width: 3; }
+.cemeteryGate { fill: none; stroke: #9b9b84; stroke-width: 4; }
+.harborDetail { fill: #4a4a40; stroke: #a29879; stroke-width: 2; opacity: .8; }
+.harborDetail .mast { fill: none; stroke-width: 3; }
+.mapFurniture { fill: rgba(8,15,16,.45); stroke: #a89d78; stroke-width: 2; opacity: .65; }
+.mapFurniture text { fill: #c6bd9e; stroke: none; font: 12px Arial,sans-serif; letter-spacing: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .marquee { animation: atlasBeacon 3.2s ease-in-out infinite alternate; }
+}
+
+@keyframes atlasBeacon { from { fill: #896b31; } to { fill: #c79b3f; } }

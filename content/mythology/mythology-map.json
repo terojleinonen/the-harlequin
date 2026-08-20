@@ -1,0 +1,122 @@
+{
+  "center": {
+    "id": "harlequin",
+    "title": "The Harlequin",
+    "type": "concept",
+    "summary": "The force at the center of Mercy Harbor's mythology. Not a monster, but the shape truth takes when performance collapses.",
+    "image": "/mythology/harlequin.jpg",
+    "rule": "The Harlequin grows stronger whenever performance replaces truth.",
+    "storyQuestions": [
+      "Is the Harlequin an entity or a reflection of collective belief?",
+      "Can truth destroy the Harlequin or merely transform it?",
+      "Why does the phenomenon always manifest through performance?"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "mirror-hall",
+      "title": "Mirror Hall",
+      "type": "location",
+      "summary": "The place where reflection and truth stop agreeing.",
+      "image": "/locations/mirror-hall-v2.jpeg",
+      "rule": "No two people see the same reflection.",
+      "storyQuestions": [
+        "Why do different people see different reflections?",
+        "Can a reflection exist without a person?",
+        "What happens when someone refuses to look?"
+      ],
+      "themes": ["identity", "truth"]
+    },
+    {
+      "id": "costume-vault",
+      "title": "Costume Vault",
+      "type": "location",
+      "summary": "An archive of identities, roles, and performances.",
+      "image": "/locations/costume-vault-v1.jpeg",
+      "rule": "Every costume preserves part of the identity of its last wearer.",
+      "storyQuestions": [
+        "Do costumes preserve memory?",
+        "Can identity survive after the costume is destroyed?",
+        "Who created the first costume?"
+      ],
+      "themes": ["identity", "performance"]
+    },
+    {
+      "id": "night-of-ashes",
+      "title": "Night Of Ashes",
+      "type": "event",
+      "summary": "The event Mercy Harbor remembers differently.",
+      "image": "/images/events/night-of-ashes.jpg",
+      "rule": "Every witness remembers a different final performance.",
+      "storyQuestions": [
+        "What really happened during the final performance?",
+        "Why does every witness remember a different ending?",
+        "Was the fire an accident, a ritual, or something else entirely?"
+      ],
+      "themes": ["memory", "denial"]
+    },
+    {
+      "id": "grand-meridian",
+      "title": "Grand Meridian",
+      "type": "location",
+      "summary": "The theater where the town learned to perform itself.",
+      "image": "/images/locations/grand-meridian.jpg",
+      "rule": "Stories performed often enough begin affecting reality.",
+      "themes": ["performance", "memory"]
+    },
+    {
+      "id": "sarah-holt",
+      "title": "Sarah Holt",
+      "type": "character",
+      "summary": "The protector forced to choose truth over stability.",
+      "image": "/images/characters/sarah-holt.jpg",
+      "rule": "Truth always costs Sarah something personal.",
+      "storyQuestions": [
+        "How much truth is Sarah willing to sacrifice her life for?",
+        "Can she protect the town without becoming part of its deception?"
+      ],
+      "themes": ["truth", "identity"]
+    },
+    {
+      "id": "elias-mercer",
+      "title": "Elias Mercer",
+      "type": "character",
+      "summary": "The caretaker whose timeline refuses to make sense.",
+      "image": "/images/characters/elias-mercer.jpg",
+      "rule": "Elias exists in conflicting timelines simultaneously.",
+      "storyQuestions": [
+        "Why does Elias appear in conflicting timelines?",
+        "Is Elias remembering the past or reliving it?"
+      ],
+      "themes": ["memory", "denial"]
+    },
+    {
+      "id": "pocket-watch",
+      "title": "Pocket Watch",
+      "type": "artifact",
+      "summary": "Stopped at 23:17. The moment memory fractures.",
+      "image": "/images/artifacts/pocket-watch.jpg",
+      "rule": "The watch always stops at moments reality fractures.",
+      "themes": ["memory"]
+    },
+    {
+      "id": "burned-program",
+      "title": "Burned Program",
+      "type": "artifact",
+      "summary": "Proof that the final performance may not have been final.",
+      "image": "/images/artifacts/burned-program.jpg",
+      "rule": "The final act changes depending on who reads it.",
+      "themes": ["performance", "memory"]
+    }
+  ],
+  "connections": [
+    { "from": "harlequin", "to": "mirror-hall", "label": "reveals" },
+    { "from": "harlequin", "to": "costume-vault", "label": "performs through" },
+    { "from": "harlequin", "to": "night-of-ashes", "label": "emerges from" },
+    { "from": "harlequin", "to": "grand-meridian", "label": "haunts" },
+    { "from": "mirror-hall", "to": "sarah-holt", "label": "confronts" },
+    { "from": "night-of-ashes", "to": "elias-mercer", "label": "binds" },
+    { "from": "night-of-ashes", "to": "pocket-watch", "label": "freezes" },
+    { "from": "grand-meridian", "to": "burned-program", "label": "contains" }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "elias-mercer",
+  "type": "character",
+  "name": "Elias Mercer",
+  "officialAge": 58,
+  "occupation": "Caretaker",
+  "status": "Unknown",
+  "mask": "Unknown",
+  "truth": "Unknown",
+  "summary": "The longtime caretaker of the Grand Meridian Theater. Records concerning Elias are inconsistent. Photographs place him in locations decades apart without visible signs of aging. No one can fully explain how long he has worked at the theater.",
+  "image": "/images/characters/elias-mercer-campaign-v1.webp",
+  "symbol": "Ring Of Keys",
+  "color": "Tarnished Gold",
+  "arc": {
+    "start": "Caretaker",
+    "middle": "Guide",
+    "end": "Unknown"
+  },
+  "coreWound": "Unknown.",
+  "greatestFear": "Unknown.",
+  "greatestDesire": "Unknown.",
+  "relatedCharacters": [
+    "ethan-graves",
+    "sarah-holt",
+    "evelyn-bishop",
+    "noah-bishop"
+  ],
+  "relatedLocations": [
+    "grand-meridian",
+    "costume-vault",
+    "mirror-hall",
+    "room-17"
+  ],
+  "relatedEvents": [
+    "night-of-ashes",
+    "actor-reports",
+    "false-witness-events"
+  ],
+  "relatedArtifacts": [
+    "theater-keys",
+    "maintenance-ledger",
+    "pocket-watch"
+  ],
+  "quotes": [
+    "Some doors are locked for a reason.",
+    "The theater was here before me. It will be here after me."
+  ],
+  "notes": [
+    "Age cannot be independently verified.",
+    "Employment records before 1987 are incomplete.",
+    "Appears in multiple photographs spanning several decades."
+  ]
+}

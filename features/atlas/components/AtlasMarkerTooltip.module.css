@@ -1,0 +1,54 @@
+.tooltip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 14px);
+  width: max-content;
+  max-width: 230px;
+  padding: 10px 12px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(176, 138, 58, .32);
+  background: rgba(5, 7, 12, .96);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .4);
+  color: var(--ivory);
+  pointer-events: none;
+  z-index: 200;
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 8px;
+  height: 8px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  border-right: 1px solid rgba(176, 138, 58, .32);
+  border-bottom: 1px solid rgba(176, 138, 58, .32);
+  background: rgba(5, 7, 12, .96);
+}
+
+.tooltip span,
+.tooltip strong,
+.tooltip small {
+  display: block;
+}
+
+.tooltip span {
+  margin-bottom: 4px;
+  color: var(--gold);
+  font-size: .62rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.tooltip strong {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.tooltip small {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: .72rem;
+}

@@ -1,0 +1,16 @@
+{
+  "id": "town-gazette-1987-10-15",
+  "type": "document",
+  "classification": "News",
+  "title": "Mercy Harbor Gazette - October 15, 1987",
+  "date": "1987-10-15",
+  "status": "Published",
+  "author": "Mercy Harbor Gazette",
+  "summary": "Newspaper coverage of the fire.",
+  "image": "/images/documents/town-gazette-1987-10-15-v1.webp",
+  "content": "Town officials expressed confidence in the ongoing investigation and urged residents to avoid speculation. Community leaders emphasized unity and resilience following the tragic loss of the Grand Meridian Theater.",
+  "relatedCharacters": [],
+  "relatedLocations": ["grand-meridian", "town-hall"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": []
+}

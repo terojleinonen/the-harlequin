@@ -1,0 +1,16 @@
+{
+  "id": "witness-statement-004",
+  "type": "document",
+  "classification": "Witness",
+  "title": "Witness Statement #004",
+  "date": "1987-10-15",
+  "status": "Complete",
+  "author": "Mercy Harbor Sheriff's Department",
+  "summary": "Witness claims the theater was nearly empty.",
+  "image": "/images/documents/witness-statement-004-v1.webp",
+  "content": "I do not understand why people keep saying there was an audience. The theater was almost empty when I arrived. I remember seeing perhaps a dozen people. Most seats were vacant. I would swear to that under oath.",
+  "relatedCharacters": [],
+  "relatedLocations": ["grand-meridian"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "witness-statement-001",
+  "type": "document",
+  "classification": "Witness",
+  "title": "Witness Statement #001",
+  "date": "1987-10-15",
+  "status": "Partial",
+  "author": "Mercy Harbor Sheriff's Department",
+  "summary": "Audience member claims everyone stood simultaneously moments before the fire.",
+  "image": "/images/documents/witness-statement-001-v1.webp",
+  "content": "I remember the audience standing at the same time. Nobody gave a signal. Nobody spoke. One moment everyone was seated and the next they were on their feet looking toward the stage. I thought it was part of the performance. Then the lights changed and people started shouting.",
+  "relatedCharacters": [],
+  "relatedLocations": ["grand-meridian"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": ["burned-program"]
+}

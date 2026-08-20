@@ -1,0 +1,15 @@
+{
+  "id": "charred-mask",
+  "type": "artifact",
+  "name": "Charred Mask",
+  "status": "Recovered",
+  "image": "/images/artifacts/charred-mask-detail-v1.webp",
+  "description": "A damaged theatrical mask found among the ruins.",
+  "relatedLocations": [
+    "costume-vault",
+    "grand-meridian"
+  ],
+  "relatedEvents": [
+    "night-of-ashes"
+  ]
+}

@@ -1,0 +1,60 @@
+<svg
+  width="128"
+  height="128"
+  viewBox="0 0 128 128"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <circle
+    cx="64"
+    cy="64"
+    r="56"
+    stroke="#b08a3a"
+    stroke-width="2"
+    opacity="0.9"
+  />
+
+  <circle
+    cx="64"
+    cy="64"
+    r="42"
+    stroke="#b08a3a"
+    stroke-width="1.5"
+    opacity="0.6"
+  />
+
+  <path
+    d="M64 18 L92 64 L64 110 L36 64 Z"
+    stroke="#b08a3a"
+    stroke-width="2"
+    fill="none"
+  />
+
+  <path
+    d="M64 18 L64 110"
+    stroke="#b08a3a"
+    stroke-width="1"
+    opacity="0.6"
+  />
+
+  <path
+    d="M36 64 L92 64"
+    stroke="#b08a3a"
+    stroke-width="1"
+    opacity="0.6"
+  />
+
+  <circle
+    cx="64"
+    cy="64"
+    r="7"
+    fill="#b08a3a"
+  />
+
+  <circle
+    cx="64"
+    cy="64"
+    r="3"
+    fill="#05070b"
+  />
+</svg>

@@ -1,0 +1,18 @@
+{
+  "id": "grace-whitlock",
+  "type": "character",
+  "name": "Grace Whitlock",
+  "occupation": "Historical Society Director",
+  "status": "Active",
+  "mask": "The Archivist",
+  "truth": "Preservation can be another form of concealment.",
+  "summary": "Director of the Historical Society. Grace altered catalog metadata to restrict dangerous records, preserving the material while ensuring almost no one could find it.",
+  "image": "/images/characters/grace-whitlock-campaign-v1.webp",
+  "symbol": "Accession Stamp",
+  "color": "Archive Blue",
+  "revealAfter": "s01e02",
+  "relatedCharacters": ["noah-bishop", "ethan-graves"],
+  "relatedLocations": ["library-archive"],
+  "relatedEvents": ["smiling-sailor-discovery"],
+  "relatedArtifacts": ["archive-keys", "missing-photograph"]
+}

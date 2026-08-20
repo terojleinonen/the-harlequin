@@ -1,0 +1,16 @@
+{
+  "id": "fire-department-report",
+  "type": "document",
+  "classification": "Official",
+  "title": "Fire Department Incident Report",
+  "date": "1987-10-16",
+  "status": "Official",
+  "author": "Mercy Harbor Fire Department",
+  "summary": "Official determination attributes the fire to an electrical malfunction.",
+  "image": "/images/documents/fire-department-report-v1.webp",
+  "content": "Preliminary investigation indicates probable electrical failure originating backstage. Fire spread rapidly through older structural elements. No evidence of criminal activity was identified at the time of inspection.",
+  "relatedCharacters": [],
+  "relatedLocations": ["grand-meridian"],
+  "relatedEvents": ["night-of-ashes"],
+  "relatedArtifacts": ["pocket-watch"]
+}

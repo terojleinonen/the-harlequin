@@ -1,0 +1,14 @@
+{
+  "id": "fathers-watch",
+  "type": "artifact",
+  "name": "Father's Watch",
+  "status": "Private",
+  "image": "/images/artifacts/fathers-watch-detail-v1.webp",
+  "description": "Sarah Holt inherited watch, stopped at 11:17 PM.",
+  "relatedCharacters": [
+    "sarah-holt"
+  ],
+  "relatedEvents": [
+    "night-of-ashes"
+  ]
+}

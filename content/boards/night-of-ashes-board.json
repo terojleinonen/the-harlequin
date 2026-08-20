@@ -1,0 +1,61 @@
+{
+  "id": "night-of-ashes-board",
+  "title": "Night of Ashes",
+  "subtitle": "October 14, 1987",
+  "status": "Archive Confidential",
+  "columns": [
+    {
+      "id": "people",
+      "title": "People",
+      "records": ["ethan-graves", "sarah-holt", "elias-mercer"]
+    },
+    {
+      "id": "places",
+      "title": "Places",
+      "records": ["grand-meridian", "mirror-hall"]
+    },
+    {
+      "id": "documents",
+      "title": "Documents",
+      "records": [
+        "witness-statement-001",
+        "fire-department-report",
+        "missing-photograph-analysis"
+      ]
+    },
+    {
+      "id": "artifacts",
+      "title": "Artifacts",
+      "records": ["pocket-watch", "burned-program"]
+    }
+  ],
+  "questions": [
+    "Why was Ethan Graves in Mercy Harbor?",
+    "What was in the sealed room?",
+    "The photograph is the key. But to what?"
+  ],
+  "connections": [
+    {
+      "from": "ethan-graves",
+      "to": "grand-meridian"
+    },
+    {
+      "from": "grand-meridian",
+      "to": "fire-department-report"
+    },
+    {
+      "from": "missing-photograph-analysis",
+      "to": "mirror-hall"
+    },
+    {
+      "from": "elias-mercer",
+      "to": "pocket-watch"
+    }
+  ],
+  "notes": [
+    "WHY DID HE LIE?",
+    "ROOM 17 EXISTS",
+    "CHECK PHOTO AGAIN",
+    "WATCH STOPPED AT 23:17"
+  ]
+}

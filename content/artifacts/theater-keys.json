@@ -1,0 +1,17 @@
+{
+  "id": "theater-keys",
+  "type": "artifact",
+  "name": "Ring Of Theater Keys",
+  "status": "Active",
+  "image": "/images/artifacts/theater-keys-detail-v1.webp",
+  "description": "Master keys used throughout the Grand Meridian.",
+  "holder": "elias-mercer",
+  "relatedLocations": [
+    "grand-meridian",
+    "costume-vault",
+    "room-17"
+  ],
+  "relatedCharacters": [
+    "elias-mercer"
+  ]
+}

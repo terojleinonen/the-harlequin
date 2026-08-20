@@ -1,0 +1,45 @@
+.related {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(232, 223, 202, .12)
+}
+
+.related h2 {
+    margin: 0 0 18px;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: .18em;
+    font-size: .8rem
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px
+}
+
+.link {
+    display: grid;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid rgba(232, 223, 202, .12);
+    background: rgba(232, 223, 202, .045);
+    color: var(--ivory);
+    text-decoration: none
+}
+
+.link:hover {
+    border-color: rgba(176, 138, 58, .5)
+}
+
+.link span {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: .16em;
+    font-size: .68rem
+}
+
+.link strong {
+    font-family: var(--font-serif);
+    font-weight: 500
+}

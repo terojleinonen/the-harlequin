@@ -1,0 +1,85 @@
+.page {
+  height: calc(100vh - 72px); /* adjust if your nav height differs */
+  overflow: hidden;
+  background:
+    linear-gradient(
+      180deg,
+      #07111b,
+      #04080d
+    );
+
+  color: var(--ivory);
+}
+
+.kicker {
+  margin: 0 0 8px;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 2.8rem;
+}
+
+.eventReplay {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+}
+
+.workspace {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 420px minmax(0, 1fr);
+}
+
+.sidebar {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.mapArea {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .page {
+    height: auto;
+    min-height: calc(100vh - 68px);
+    overflow: visible;
+  }
+
+  .workspace {
+    display: flex;
+    flex-direction: column;
+    min-height: inherit;
+  }
+
+  .mapArea {
+    order: 1;
+    height: min(72vh, 680px);
+    min-height: 520px;
+  }
+
+  .sidebar {
+    order: 2;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 520px) {
+  .mapArea {
+    height: 68vh;
+    min-height: 440px;
+  }
+}
