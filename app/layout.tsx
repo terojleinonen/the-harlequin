@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import Navigation from "@/components/Navigation";
 import SiteFooter from "@/components/SiteFooter";
 import { getSiteUrl } from "@/lib/site-url";
@@ -65,6 +66,7 @@ export default function RootLayout({
         <Navigation />
         <div id="main-content">{children}</div>
         <SiteFooter />
+        <Analytics />
       </body>
     </html>
   );
